@@ -16,8 +16,8 @@ https://youtu.be/P9uvICyE9iw
 
 ## 2 ##
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=P9uvICyE9iw
-" target="_blank"><img src="https://i9.ytimg.com/vi/P9uvICyE9iw/mq3.jpg" width="240" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?feature=player_embedded&v=P9uvICyE9iw
+" target="_blank"><img src="https://img.youtube.com/vi/P9uvICyE9iw/0.jpg" width="240" height="180" border="10" /></a>
 
 ***
 
