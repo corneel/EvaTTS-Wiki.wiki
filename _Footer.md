@@ -1,1 +1,1 @@
-![](https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Images/Logo-Compact.gif)Copyright (c) 2018 Augmented Enterprise, Inc. 
+<img src="https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Images/Logo-Compact.gif" width="100">Copyright (c) 2018 Augmented Enterprise, Inc. 
