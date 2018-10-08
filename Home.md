@@ -2,6 +2,6 @@
 
 This wiki describes the features of the Eva Avatar TTS product that is available on the Unreal Marketplace. 
 
-![FeaturedImage.PNG](FeaturedImage)
+![/master/FeaturedImage.PNG](FeaturedImage)
 
 
