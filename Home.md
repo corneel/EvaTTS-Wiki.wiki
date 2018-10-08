@@ -16,6 +16,8 @@ https://youtu.be/P9uvICyE9iw
 
 ## 2 ##
 
+![](https://img.youtube.com/vi/P9uvICyE9iw/0.jpg)
+
 <a href="https://www.youtube.com/watch?feature=player_embedded&v=P9uvICyE9iw" target="_blank"><img src="https://img.youtube.com/vi/P9uvICyE9iw/0.jpg" width="width="1200" border="10" /></a>
 
 ***
