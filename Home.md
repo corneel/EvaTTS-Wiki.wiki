@@ -6,16 +6,20 @@ This wiki describes the features of the Eva Avatar TTS product that is available
 
 ## 1 ##
 
-
 <figure class="video_container">
   <iframe src="https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Videos/Video1.mp4" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
+***
+
 https://youtu.be/P9uvICyE9iw
+
 ## 2 ##
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=P9uvICyE9iw
 " target="_blank"><img src="https://i9.ytimg.com/vi/P9uvICyE9iw/mq3.jpg" width="240" height="180" border="10" /></a>
+
+***
 
 ## 3 ##
 
@@ -25,7 +29,7 @@ https://youtu.be/P9uvICyE9iw
   </video>
 </figure>
 
-
+***
 
 
 
