@@ -1,3 +1,3 @@
-Eva Avatar TTS provides Text-to-Speech capabilities to Unreal Engine and makes lip syncing of existing or new wave files easy. Eva Avatar is a product of Augmented Enterprise, Inc. and is available on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/store).
+The Eva-TTS Speech Synthesis product provides Text-to-Speech capabilities to Unreal Engine and makes lip syncing of existing or new wave files easy. Eva-TTS is a product of Augmented Enterprise, Inc. and is available on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/store).
 
 <img src="https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Images/Logo-Compact.gif" width="20"> Copyright (c) 2018 Augmented Enterprise, Inc. 
