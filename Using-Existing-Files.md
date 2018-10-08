@@ -1,1 +1,1 @@
-This page will describe how to use EvaAvatarTTS to create lip syncing with existing sound files.
+This page will describe how to use Eva-TTS to create lip syncing with existing sound files.
