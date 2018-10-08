@@ -8,7 +8,7 @@ This wiki describes the features of the Eva Avatar TTS product that is available
 
 
 <figure class="video_container">
-  <iframe src="https://i9.ytimg.com/vi/P9uvICyE9iw/mq3.jpg" frameborder="0" allowfullscreen="true"> </iframe>
+  <iframe src="https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Videos/Video1.mp4" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
 https://youtu.be/P9uvICyE9iw
