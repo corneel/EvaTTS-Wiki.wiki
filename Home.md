@@ -18,7 +18,7 @@ This wiki describes the features of the Eva Avatar TTS product that is available
 ## 3 ##
 <!-- blank line -->
 <figure class="video_container">
-  <video controls="true" allowfullscreen="true" poster="path/to/poster_image.png">
+  <video controls="true" allowfullscreen="true" poster="Videos/Video1.mp4">
     <source src="Videos/Video1.mp4" type="video/mp4">
   </video>
 </figure>
