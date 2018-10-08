@@ -8,24 +8,23 @@ This wiki describes the features of the Eva Avatar TTS product that is available
 
 
 <figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/enMumwvLAug" frameborder="0" allowfullscreen="true"> </iframe>
+  <iframe src="https://youtu.be/P9uvICyE9iw" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
 
 
 ## 2 ##
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=P9uvICyE9iw
-" target="_blank"><img src="http://img.youtube.com/vi/P9uvICyE9iw/0.jpg" width="240" height="180" border="10" /></a>
+" target="_blank"><img src="https://youtu.be/P9uvICyE9iw" width="240" height="180" border="10" /></a>
 
 ## 3 ##
 
-<!-- blank line -->
 <figure class="video_container">
   <video controls="true" allowfullscreen="true" poster="Videos/Video1.mp4">
     <source src="Videos/Video1.mp4" type="video/mp4">
   </video>
 </figure>
-<!-- blank line -->
+
 
 
 
