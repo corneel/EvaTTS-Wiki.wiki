@@ -1,6 +1,6 @@
 # Welcome to the EvaAvatarTTS wiki # 
 
-This wiki describes the features of the Eva Avatar TTS product that is available on the Unreal Marketplace. 
+This wiki describes the features of the Eva Avatar TTS product. Please follow the links on the right to navigate to the various pages. 
 
 <img src="https://media.giphy.com/media/9rrfFYKEt2wbtNlVha/giphy.gif" width="1200">
 
