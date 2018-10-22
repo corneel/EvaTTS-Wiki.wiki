@@ -1,3 +1,5 @@
-The Eva-TTS Speech Synthesis product provides Text-to-Speech capabilities to Unreal Engine and makes lip syncing of existing or new wave files easy. Eva-TTS is a product of Augmented Enterprise, Inc. and is available on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/store).
+The Eva-TTS Speech Synthesis product provides Text-to-Speech capabilities to Unreal Engine and makes lip syncing of existing or new wave files easy. You can use this product to set the animation timings of existing sound files or you can use the Text-to-Speech functionality to create new sound files. You can also use time dilation controls to slow down the animation and get the timing just right. You can use any Microsoft voice that is installed on your computer. The product ships with several skins and particles, and you can also adjust light color and intensity using widgets. When you select the save option, the WAV file, as well as the phoneme timings, are stored in your game file location for future use. 
+
+Eva-TTS is a product of Augmented Enterprise, Inc. and is available on the [Unreal Marketplace](https://www.unrealengine.com/marketplace/store).
 
 <img src="https://github.com/corneel/EvaAvatarTTS-Wiki/blob/master/Images/Logo-Compact.gif" width="20"> Copyright (c) 2018 Augmented Enterprise, Inc. 
