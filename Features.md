@@ -7,7 +7,8 @@ Eva-TTS has the following features:
 * Fine tuning of sound delay and animation speed.
 * For special effects, you can change the avatar skin, accompanying particles, light color and intensity. 
 
-![](https://github.com/corneel/Eva-TTS-Wiki/blob/master/Images/Capture4.PNG)![](https://github.com/corneel/Eva-TTS-Wiki/blob/master/Images/Capture5.PNG)
+![](https://github.com/corneel/Eva-TTS-Wiki/blob/master/Images/Capture4.PNG)
+![](https://github.com/corneel/Eva-TTS-Wiki/blob/master/Images/Capture5.PNG)
 
 * All animation and sound features are shipped in an Actor component to make it portable to other Actors. 
 * Save WAV files created with Text-to-Speech and the Phoneme timings in an accompanying JSON file. 
