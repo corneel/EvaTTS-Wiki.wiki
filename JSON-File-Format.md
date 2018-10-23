@@ -19,7 +19,7 @@ Eva-TTS use the following JSON file format to store the timings of animations.
 		}...
         ]
 	"Asset": "SoundWave'/Game/This_is_Eva.This_is_Eva'"
-}``
+}`
 
 
 ***
