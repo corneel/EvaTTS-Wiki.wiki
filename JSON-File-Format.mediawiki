@@ -1,4 +1,4 @@
-Eva-TTS use the following JSON file format to store the timings of animations. 
+Eva-TTS use the following JSON file format to store the timings of animations. Phoneme durations can be a minimum of 0.02 of a second. The sound asset name is also listed with the phonemes.
   
 ```
 {
