@@ -18,6 +18,6 @@ Eva-TTS has the following features:
 
 
 * All animation and sound features are shipped in an Actor component to make it portable to other Actors. 
-* Save WAV files created with Text-to-Speech and the Phoneme timings in an accompanying N file. 
+* Save WAV files created with Text-to-Speech and the Phoneme timings in an accompanying [JSON](https://github.com/corneel/Eva-TTS-Wiki/wiki/JSON-File-Formats) file. 
 
 An introduction video is available here: https://youtu.be/6hbfyn5oFwk
