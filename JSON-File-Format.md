@@ -22,4 +22,6 @@ Eva-TTS use the following JSON file format to store the timings of animations.
 }``
 
 
+***
+
 The phonemes exist as an array that appears in addition to the text of the file. The minimum timing for a phoneme is 0.02 of a second. The sound file asset that will be used is displayed in the Asset tag. 
