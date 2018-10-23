@@ -1,7 +1,6 @@
 Eva-TTS use the following JSON file format to store the timings of animations. 
   
 ```
-  
 {
 	"Name": "This is EVA",
 	"Text": "This is EVA",
