@@ -4,7 +4,7 @@ This wiki describes the features of the This is the Eva-TTS Speech Synthesis pro
 
 <img src="https://media.giphy.com/media/9rrfFYKEt2wbtNlVha/giphy.gif" width="1200">
 
-![](https://github.com/corneel/Eva-TTS-Wiki/wiki/FeaturedImage.png)
+![](https://github.com/corneel/Eva-TTS-Wiki/wiki/Images/FeaturedImage.png)
 
 
 ***
